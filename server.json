@@ -1,0 +1,51 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.user/notion-md-agent",
+  "description": "Markdown-first MCP server for Notion API with 9 composite tools and 39+ actions.",
+  "repository": {
+    "url": "https://github.com/user/notion-md-agent.git",
+    "source": "github"
+  },
+  "version": "2.33.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@user/notion-md-agent",
+      "version": "2.33.0",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "description": "Notion integration token. Create at https://www.notion.so/my-integrations",
+          "isRequired": true,
+          "isSecret": true,
+          "name": "NOTION_TOKEN"
+        }
+      ]
+    },
+    {
+      "registryType": "oci",
+      "identifier": "docker.io/user/notion-md-agent:latest",
+      "runtimeHint": "docker",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "description": "Notion integration token. Create at https://www.notion.so/my-integrations",
+          "isRequired": true,
+          "isSecret": true,
+          "name": "NOTION_TOKEN"
+        }
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://notion-md-agent.user.com/mcp"
+    }
+  ]
+}

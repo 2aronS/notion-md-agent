@@ -1,0 +1,87 @@
+{
+  "name": "notion-md-agent",
+  "mcpName": "io.github.user/notion-md-agent",
+  "keywords": [
+    "notion",
+    "api",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "ai-agent",
+    "composite-tools",
+    "claude",
+    "cursor",
+    "copilot",
+    "antigravity",
+    "codex",
+    "opencode"
+  ],
+  "version": "0.1.0",
+  "license": "MIT",
+  "type": "module",
+  "packageManager": "bun@1.2.21",
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc -build && node scripts/build-cli.js",
+    "dev": "tsx watch scripts/start-server.ts",
+    "dev:http": "TRANSPORT_MODE=http tsx watch scripts/start-server.ts",
+    "test": "vitest --passWithNoTests",
+    "test:watch": "vitest watch",
+    "test:full": "vitest run tests/live/*.full.test.ts",
+    "test:coverage": "vitest --coverage",
+    "lint": "biome lint src",
+    "lint:fix": "biome lint --write src",
+    "format": "biome format --write .",
+    "format:check": "biome format .",
+    "type-check": "tsc --noEmit",
+    "check": "biome check . && bun run type-check",
+    "check:fix": "biome check --write . && bun run type-check",
+    "prepublishOnly": "bun run build",
+    "docker:build": "docker build -t user/notion-md-agent:latest .",
+    "docker:push": "docker push user/notion-md-agent:latest",
+    "docker:run": "docker run --rm -i -e NOTION_TOKEN user/notion-md-agent:latest"
+  },
+  "bin": {
+    "notion-md-agent": "bin/cli.mjs"
+  },
+  "engines": {
+    "node": ">=24.15.0"
+  },
+  "files": [
+    "build/",
+    "bin/",
+    "README.md",
+    "LICENSE"
+  ],
+  "dependencies": {
+    "zod": "^4.4.3",
+    "@notionhq/client": "^5.20.0",
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "@user/mcp-core": "1.14.0"
+  },
+  "trustedDependencies": [
+    "esbuild"
+  ],
+  "devDependencies": {
+    "@vitest/coverage-v8": "^4.1.5",
+    "@types/node": "^24.12.3",
+    "esbuild": "^0.28.0",
+    "@biomejs/biome": "^2.4.14",
+    "typescript": "^5.9.3",
+    "tsx": "^4.21.0",
+    "vitest": "^4.1.5"
+  },
+  "description": "Markdown-first Notion API server with 10 composite tools for AI agents",
+  "main": "build/src/init-server.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/2aronS/notion-md-agent.git"
+  },
+  "author": "Aaron Shaw <106634141+2aronS@users.noreply.github.com>",
+  "bugs": {
+    "url": "https://github.com/2aronS/notion-md-agent/issues"
+  },
+  "homepage": "https://github.com/2aronS/notion-md-agent#readme"
+}

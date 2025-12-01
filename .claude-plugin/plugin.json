@@ -1,0 +1,29 @@
+{
+  "name": "notion-md-agent",
+  "description": "Comprehensive Notion API integration — 9 composite tools, ~95% coverage",
+  "version": "2.33.0",
+  "userConfig": {
+    "NOTION_TOKEN": {
+      "type": "string",
+      "title": "Notion integration token",
+      "description": "From https://www.notion.so/my-integrations (starts with ntn_)",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "author": {
+    "name": "user",
+    "url": "https://github.com/user"
+  },
+  "homepage": "https://github.com/user/notion-md-agent",
+  "mcpServers": {
+    "notion-md-agent": {
+      "command": "npx",
+      "args": ["--yes", "@user/notion-md-agent@latest"],
+      "env": {
+        "MCP_TRANSPORT": "stdio",
+        "NOTION_TOKEN": "${user_config.NOTION_TOKEN}"
+      }
+    }
+  }
+}
