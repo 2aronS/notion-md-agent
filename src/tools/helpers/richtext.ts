@@ -182,3 +182,4 @@ export function truncate(richText: RichTextItem[], maxLength: number): RichTextI
   const truncated = `${plainText.slice(0, maxLength - 3)}...`
   return [text(truncated)]
 }
+// fix todo
