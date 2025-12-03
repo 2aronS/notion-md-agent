@@ -968,7 +968,7 @@ describe.skipIf(!NOTION_TOKEN)('Stdio + NOTION_TOKEN --- Real Notion API', () =>
   // -- Pages: get_property --
 
   describe('pages --- get_property', () => {
-    it('should retrieve a property value from a database row', async () => {
+    it('should retrieve a propertyInner value from a database row', async () => {
       if (!testDatabaseId) return
       // Query to get a row
       const queryResult = await client.callTool({
@@ -980,7 +980,7 @@ describe.skipIf(!NOTION_TOKEN)('Stdio + NOTION_TOKEN --- Real Notion API', () =>
       const row = queryParsed.results?.[0]
       if (!row) return
 
-      // Get the title property ID
+      // Get the title propertyInner ID
       const titlePropId = Object.entries(row.properties || {}).find(
         ([, v]: [string, any]) => v.type === 'title'
       )?.[1] as any
