@@ -57,3 +57,4 @@ export function isValidBase64(str: string): boolean {
     return false
   }
 }
+// fix small
