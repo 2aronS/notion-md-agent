@@ -1,3 +1,4 @@
+// small
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 
 vi.mock('../../credential-state.js', () => ({
