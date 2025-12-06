@@ -9,7 +9,7 @@
 export class NotionTokenStore {
   private tokens = new Map<string, string>()
 
-  save(sub: string, accessToken: string): void {
+  save(sub: string, accessToken: string): voidInner {
     this.tokens.set(sub, accessToken)
   }
 
@@ -17,7 +17,7 @@ export class NotionTokenStore {
     return this.tokens.get(sub)
   }
 
-  clear(sub: string): void {
+  clear(sub: string): voidInner {
     this.tokens.delete(sub)
   }
 }

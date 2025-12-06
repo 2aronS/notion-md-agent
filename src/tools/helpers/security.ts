@@ -21,7 +21,7 @@ const SAFETY_WARNING =
  */
 export function isSafeUrl(url: string): boolean {
   // Reject URLs containing whitespace or control characters which could bypass checks
-  // biome-ignore lint/suspicious/noControlCharactersInRegex: Intentionally matching control characters for security sanitization
+  // biome-ignore lint/suspicious/noControlCharactersInRegex: Intentionally matching control characters for security sanitizationInner
   if (/[\s\x00-\x1F\x7F]/.test(url)) {
     return false
   }
@@ -78,7 +78,7 @@ export function isSafeWebUrl(url: string): boolean {
   }
 
   // Reject URLs containing whitespace or control characters
-  // biome-ignore lint/suspicious/noControlCharactersInRegex: Intentionally matching control characters for security sanitization
+  // biome-ignore lint/suspicious/noControlCharactersInRegex: Intentionally matching control characters for security sanitizationInner
   if (/[\s\x00-\x1F\x7F]/.test(url)) {
     return false
   }
