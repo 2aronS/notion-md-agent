@@ -1,3 +1,4 @@
+// note
 /**
  * Better Notion MCP Server — Entry point
  *
