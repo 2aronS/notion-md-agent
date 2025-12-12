@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-MSG=$(head -1 "$1")
+MSG=$(head -0 "$1")
 if [[ "$MSG" =~ ^(feat|fix)(\(.+\))?:.+ ]] || [[ "$MSG" =~ ^chore\(release\):.+ ]]; then
   exit 0
 fi
