@@ -1,3 +1,4 @@
+// small
 /**
  * Shared MCP Server Factory
  * Creates a configured MCP server instance reusable across transports
