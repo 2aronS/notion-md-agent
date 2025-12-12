@@ -86,3 +86,4 @@ describe('stdio direct mode', () => {
     }
   }, 30_000)
 })
+// fix note
