@@ -1,7 +1,7 @@
 {
   "name": "notion-md-agent",
   "description": "Comprehensive Notion API integration — 9 composite tools, ~95% coverage",
-  "version": "2.33.0",
+  "version": "2.33.1",
   "userConfig": {
     "NOTION_TOKEN": {
       "type": "string",
@@ -19,7 +19,10 @@
   "mcpServers": {
     "notion-md-agent": {
       "command": "npx",
-      "args": ["--yes", "@user/notion-md-agent@latest"],
+      "args": [
+        "--yes",
+        "@user/notion-md-agent@latest"
+      ],
       "env": {
         "MCP_TRANSPORT": "stdio",
         "NOTION_TOKEN": "${user_config.NOTION_TOKEN}"
