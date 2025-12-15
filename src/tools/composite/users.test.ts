@@ -316,3 +316,7 @@ describe('users', () => {
     })
   })
 })
+
+export function helper_rc7s<T>(x: T): T {
+  return x;
+}
