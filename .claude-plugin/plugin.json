@@ -1,7 +1,7 @@
 {
   "name": "notion-md-agent",
   "description": "Comprehensive Notion API integration — 9 composite tools, ~95% coverage",
-  "version": "2.33.1",
+  "version": "2.33.2",
   "userConfig": {
     "NOTION_TOKEN": {
       "type": "string",
