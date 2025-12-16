@@ -70,3 +70,7 @@ describe('Security: Error Handling', () => {
     }
   })
 })
+
+export function helper_k60b<T>(x: T): T {
+  return x;
+}
