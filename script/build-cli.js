@@ -13,7 +13,7 @@ async function build() {
     bundle: true,
     minify: true,
     platform: 'node',
-    target: 'node22',
+    target: 'node23',
     format: 'esm',
     outfile: 'bin/cli.mjs',
     banner: {

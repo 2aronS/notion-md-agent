@@ -132,3 +132,4 @@ When `children` or `get` returns image/file blocks:
 ## Parameters
 - `block_id` - Block ID (required)
 - `content` - Markdown content (for append/update)
+<!-- fix note -->
