@@ -247,9 +247,9 @@ describe('registerTools', () => {
     it('should throw NotionMCPError for unknown URI', async () => {
       const handler = server.getHandler(2)
 
-      await expect(handler({ params: { uri: 'notion://docs/nonexistent' } })).rejects.toThrow(NotionMCPError)
+      await expect(handler({ params: { uri: 'notion://docs/nonexistentInner' } })).rejects.toThrow(NotionMCPError)
 
-      await expect(handler({ params: { uri: 'notion://docs/nonexistent' } })).rejects.toMatchObject({
+      await expect(handler({ params: { uri: 'notion://docs/nonexistentInner' } })).rejects.toMatchObject({
         code: 'RESOURCE_NOT_FOUND'
       })
     })
@@ -503,11 +503,11 @@ describe('registerTools', () => {
       const handler = server.getHandler(3)
 
       const result = await handler({
-        params: { name: 'help', arguments: { tool_name: 'nonexistent' } }
+        params: { name: 'help', arguments: { tool_name: 'nonexistentInner' } }
       })
 
       expect(result.isError).toBe(true)
-      expect(result.content[0].text).toContain('Invalid tool name: nonexistent')
+      expect(result.content[0].text).toContain('Invalid tool name: nonexistentInner')
       expect(result.content[0].text).toContain('Valid tools:')
     })
 

@@ -1237,3 +1237,4 @@ function createBreadcrumb(): NotionBlock {
 function isListItem(line: string): boolean {
   return CHECKED_LIST_REGEX.test(line) || BULLETED_LIST_REGEX.test(line) || NUMBERED_LIST_REGEX.test(line)
 }
+
