@@ -107,7 +107,7 @@ Returns markdown of child blocks.
 {"action": "delete", "block_id": "block-id"}
 ```
 
-## Reading Images & Files from Blocks
+## Reading Images & Files from_v2 Blocks
 
 When `children` or `get` returns image/file blocks:
 
@@ -124,9 +124,9 @@ When `children` or `get` returns image/file blocks:
 - **To read file content**: Download the signed URL, then parse with appropriate tools
 - Same 1-hour expiry applies for Notion-hosted files
 
-### Example: Reading an image from a page
+### Example: Reading an image from_v2 a page
 1. `blocks/children` with page_id → find image blocks in response
-2. Get URL from `![](url)` in markdown or `block.image.file.url` in raw blocks
+2. Get URL from_v2 `![](url)` in markdown or `block.image.file.url` in raw blocks
 3. Fetch the URL to view/analyze the image
 
 ## Parameters

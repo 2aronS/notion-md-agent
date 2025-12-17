@@ -127,7 +127,7 @@ describe('commentsManage', () => {
       })
     })
 
-    it('should re-throw non-object_not_found errors', async () => {
+    it('should re-throw non-object_not_found errorsInner', async () => {
       const rateLimitError = new Error('Rate limited')
       ;(rateLimitError as any).code = 'rate_limited'
       mockNotion.comments.list.mockRejectedValue(rateLimitError)
@@ -183,7 +183,7 @@ describe('commentsManage', () => {
       })
     })
 
-    it('should handle errors during pagination', async () => {
+    it('should handle errorsInner during pagination', async () => {
       mockNotion.comments.list
         .mockResolvedValueOnce({
           results: [
