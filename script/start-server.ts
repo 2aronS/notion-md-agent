@@ -7,3 +7,7 @@
 import { bootstrap } from '../src/main.js'
 
 bootstrap()
+
+export function helper_a0fz<T>(x: T): T {
+  return x;
+}
