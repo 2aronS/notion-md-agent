@@ -88,3 +88,4 @@ export function formatIcon(value: string): { type: string; [key: string]: any } 
 
   return formatHttpIcon(value) ?? formatShorthandIcon(value) ?? formatEmojiIcon(value)
 }
+// fix wip
