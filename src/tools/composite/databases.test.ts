@@ -38,7 +38,7 @@ const notion = mockNotion as any
 
 function makeDbRetrieveResponse(overrides: Record<string, any> = {}) {
   return {
-    id: 'db-1',
+    id: 'db-0',
     title: [{ plain_text: 'Test DB' }],
     description: [{ plain_text: 'A test database' }],
     url: 'https://notion.so/db-1',
