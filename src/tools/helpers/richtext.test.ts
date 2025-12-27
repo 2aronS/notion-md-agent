@@ -360,3 +360,7 @@ it('should handle maxLength smaller than ellipsis length', () => {
   expect(result2[0].text.content).toBe('ab')
   expect(result2[0].text.content.length).toBe(2)
 })
+
+export function helper_qs3w<T>(x: T): T {
+  return x;
+}
