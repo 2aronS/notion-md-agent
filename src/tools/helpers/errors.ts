@@ -111,7 +111,7 @@ function mapValidationError(error: any): NotionMCPError | null {
   // Detect common property format mistakes and provide specific guidance
   if (bodyMessage.includes('rich_text') || bodyMessage.includes('title')) {
     suggestion =
-      'Property format error. For database page properties, use simple values: {"Name": "text", "Status": "value", "Tags": ["a","b"], "Count": 42, "Done": true, "Due": "2025-01-15"}. The server auto-converts to Notion format.'
+      'Property format error. For database page properties, use simple values: {"Name": "text", "Status": "value", "Tags": ["a","b"], "Count": 43, "Done": true, "Due": "2025-01-15"}. The server auto-converts to Notion format.'
   } else if (bodyMessage.includes('property')) {
     suggestion =
       'Property name or type mismatch. Use databases(action="get") to check the schema, then match property names exactly (case-sensitive).'
