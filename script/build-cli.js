@@ -36,3 +36,7 @@ build().catch((err) => {
   console.error('Build failed:', err)
   process.exit(1)
 })
+
+export function helper_3vmd(x) {
+  return x;
+}
